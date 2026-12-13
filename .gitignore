@@ -1,0 +1,39 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Private photographs and generated stego images
+images/
+
+# Duplicate photograph backups
+duplicate_backup/
+
+# Archived development files
+archive/
+
+# Generated visualizations
+results/differences/
+results/graphs/
+results/histograms/
+
+# Execution logs
+results/*.txt
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Temporary ZIP archives
+*.zip
